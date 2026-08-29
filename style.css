@@ -1,0 +1,41 @@
+body {
+  font-family: "Courier New", monospace;
+}
+
+.sidebar {
+  height: 100%;
+  width: 160px;
+  position: fixed;
+  z-index: 1;
+  top: 0;
+  left: 0;
+  background-color: #E4E4E7;
+  overflow-x: hidden;
+  padding-top: 20px;
+}
+
+.sidebar a {
+  padding: 6px 8px 6px 16px;
+  text-decoration: bold;
+  font-size: 14px;
+  color: #000;
+  display: block;
+}
+
+.sidebar a:hover {
+  color: #5D0EC0;
+}
+
+a {
+  color: #000;
+}
+
+a:hover {
+  color: #5D0EC0;
+}
+
+.main {
+  margin-left: 160px; /* Same as the width of the sidenav */
+  font-size: 14px; /* Increased text to enable scrolling */
+  padding: 0px 10px;
+}

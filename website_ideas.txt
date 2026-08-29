@@ -1,0 +1,80 @@
+---Home---[index.html]
+-display current time
+-add guestbook
+
+
+---favorite links---[favlinks.html]
+https://www.ecosia.org
+https://htmlcolorcodes.com
+
+Research-related favorite links can be found under ---Research---
+
+
+
+---Research---[research.html]
+My own projects:
+-Download my bachelor's thesis on "Mesosynteny…" along with the internship report.
+
+
+Favorite links:
+
+
+
+
+---About me---[about.html]
+Who am I? + picture
+
+Social media / contact:
+-instagram
+-linked in
+-reneekuijf@gmail.com
+
+Want to find me on other platforms? Be my friend! [imbed link to ---Be my friend---]
+
+
+
+---Be my friend---[friend.html]
+The websites are sorted by usage frequency, where I rarely use the ones at the bottom.
+Feel free to add me on any of these platforms!
+
+instagram-www.instagram.com	renjeej	reneekuijf@gmail.com	082851mb
+
+spotify-www.spotify.com	renee39	reneekuijf@gmail.com	R3n33P4ssword
+
+google_main-accounts.google.com	Renee	reneekuijf@gmail.com	Koalabeer082851Mb!
+
+duolingo!
+
+inaturalist-www.inaturalist.org	renoki	reneekuijf@gmail.com	R3n33P4ssword!n4t
+
+github-www.github.com	renooki	reneekuijf@gmail.com	082851mbApple!
+
+nintendo-accounts.nintendo.com	renee01	reneekuijf@gmail.com	R3n33nint3nd0!
+
+academia-www.academia.edu	-	reneekuijf@gmail.com	tRGPk6jPjH3a
+
+soundcloud-www.soundcloud.com		reneekuijf@gmail.com	uUrJxNW9weCF2Vy
+
+discogs-www.discogs.com	renee01	reneekuijf@gmail.com	MNzMRr7afuEx!	
+
+discord-discord.com	renee1411170	reneekuijf@gmail.com	koalabeer44
+
+pinterest-www.pinterest.com	renee123408	renee@jackbridge.nl	082851Mb
+
+goodreads-www.goodreads.com	Renee	reneekuijf@gmail.com	8nShqMf9GSf9CE6
+
+quizlet-www.quizlet.com	Renee5601	reneekuijf@gmail.com	082851Mb!
+
+facebook-nl-nl.facebook.com	reneekuijf@gmail.com	082851mb
+
+
+
+---Gallery---[gallery.html]
+
+
+
+---Blog---[blog.html]
+
+
+
+
